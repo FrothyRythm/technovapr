@@ -1,0 +1,24 @@
+{
+  "name": "technovapr",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FrothyRythm/technovapr.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/FrothyRythm/technovapr/issues"
+  },
+  "homepage": "https://github.com/FrothyRythm/technovapr#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
